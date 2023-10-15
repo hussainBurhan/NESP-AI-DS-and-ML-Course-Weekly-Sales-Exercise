@@ -2,6 +2,8 @@
 import numpy as np 
 import pandas as pd
 
+import utils.transport
+import utils.session
 # Set seed for reproducibility
 np.random.seed(seed=0)
 
